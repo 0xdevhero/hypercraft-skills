@@ -1,0 +1,24 @@
+[
+  {
+    "task": "Review authentication security and authorization",
+    "expected_terms": [
+      "security",
+      "auth"
+    ]
+  },
+  {
+    "task": "Write unit tests for Python API",
+    "expected_terms": [
+      "test",
+      "python",
+      "api"
+    ]
+  },
+  {
+    "task": "Design database migration rollback strategy",
+    "expected_terms": [
+      "database",
+      "migration"
+    ]
+  }
+]

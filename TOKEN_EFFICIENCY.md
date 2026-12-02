@@ -1,0 +1,3 @@
+# Token efficiency without quality loss
+
+Use progressive disclosure: (1) compact registry metadata, (2) selected Skill instructions, (3) only the referenced resources needed. Reserve context for system policy, user requirements, project context, tools, and outputs. Estimates use UTF-8 character count / 4 and are not tokenizer-accurate. Integrations must measure with the target model tokenizer. On budget pressure: remove irrelevant references, summarize non-critical history while preserving decisions/constraints, split the task, or report inability. Never omit security or mandatory acceptance criteria silently.

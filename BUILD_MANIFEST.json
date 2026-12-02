@@ -1,0 +1,14 @@
+{
+  "product": "HyperCraft Engineering",
+  "version": "1.0.0",
+  "source_archive": "hypercraft-skills.zip",
+  "source_sha256": "43ca05a72e47864ddb2c4d37ff9a1cdef298af978cffc716a699d23d19530cd6",
+  "skills_indexed": 519,
+  "source_preservation": "upstream files preserved; .git and generated caches excluded",
+  "phases": 6,
+  "router": "lexical/advisory",
+  "mcp": "optional prototype, not core",
+  "antigravity_live_tested": false,
+  "optional_mcp_bridge_included": true,
+  "dependency_resolution": true
+}

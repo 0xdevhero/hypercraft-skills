@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "api-design": ["architecture-decision-records"],
+    "security-review": ["security-and-hardening"],
+    "tdd-workflow": ["verification-loop"]
+  }
+}
