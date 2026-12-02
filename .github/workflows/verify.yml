@@ -8,7 +8,7 @@ on:
 
 jobs:
   validate:
-    name: Lint & Validate Skills
+    name: Validate, Test & Smoke Check
     runs-on: ubuntu-latest
 
     steps:
@@ -18,48 +18,22 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: "3.11"
 
-      - name: Validate JSON Schemas
+      - name: Install Core & MCP Bridge Test Dependencies
         run: |
-          python -c "
-          import json, glob, sys
-          json_files = ['plugin.json', 'package.json', 'mcp_config.json', '.agents/plugins/marketplace.json']
-          for f in json_files:
-              try:
-                  with open(f, 'r', encoding='utf-8') as fp:
-                      json.load(fp)
-                  print(f'✅ Valid JSON: {f}')
-              except Exception as e:
-                  print(f'❌ Invalid JSON {f}: {e}')
-                  sys.exit(1)
-          "
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[test]"
+          python -m pip install -e "./integrations/mcp-bridge[dev]"
 
-      - name: Validate SKILL.md Frontmatter & Structure (500+ Skills)
-        run: |
-          python -c "
-          import glob, sys, re
-          skills = glob.glob('skills/**/SKILL.md', recursive=True) + glob.glob('ecosystem/**/SKILL.md', recursive=True)
-          if not skills:
-              print('❌ No SKILL.md files discovered!')
-              sys.exit(1)
-          print(f'Discovered {len(skills)} skills. Checking format...')
-          for path in skills:
-              with open(path, 'r', encoding='utf-8') as fp:
-                  content = fp.read()
-              if not content.startswith('---'):
-                  print(f'❌ Missing frontmatter delimiter in {path}')
-                  sys.exit(1)
-              parts = content.split('---', 2)
-              if len(parts) < 3:
-                  print(f'❌ Malformed frontmatter in {path}')
-                  sys.exit(1)
-              fm = parts[1]
-              if 'name:' not in fm or 'description:' not in fm:
-                  print(f'❌ Missing name or description in frontmatter: {path}')
-                  sys.exit(1)
-          print(f'✅ All {len(skills)} skills validated successfully!')
-          "
+      - name: Strict YAML, JSON, Registry & Governance Validation
+        run: python scripts/validate_hypercraft.py
+
+      - name: Run Core Framework Unit & Routing Evaluation Tests
+        run: python -m pytest tests/test_quality.py -v
+
+      - name: Run MCP Bridge Unit Tests
+        run: python -m pytest integrations/mcp-bridge/tests/test_bridge.py -v
 
       - name: Test UI Intelligence Script Execution
         run: |

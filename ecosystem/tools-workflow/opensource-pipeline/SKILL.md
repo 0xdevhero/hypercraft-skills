@@ -3,8 +3,6 @@ name: opensource-pipeline
 description: "Open-source pipeline: fork, sanitize, and package private projects for safe public release. Chains 3 agents (forker, sanitizer, packager). Triggers: '/opensource', 'open source this', 'make this public', 'prepare for open source'. Use when a private project must be forked, stripped of secrets, and packaged for public release."
 metadata:
   origin: HyperCraft Core Distribution
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

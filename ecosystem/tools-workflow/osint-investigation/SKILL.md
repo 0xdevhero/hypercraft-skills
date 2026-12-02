@@ -4,8 +4,6 @@ description: Sparse-clue OSINT investigation methodology for extracting overlook
 license: CC-BY-SA-4.0
 metadata:
   origin: HyperCraft Core Distribution
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

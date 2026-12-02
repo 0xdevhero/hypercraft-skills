@@ -3,8 +3,6 @@ name: terminal-ops
 description: Evidence-first repo execution workflow for HyperCraft. Use when the user wants a command run, a repo checked, a CI failure debugged, or a narrow fix pushed with exact proof of what was executed and verified.
 metadata:
   origin: HyperCraft Core Distribution
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

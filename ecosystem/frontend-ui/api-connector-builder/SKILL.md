@@ -4,8 +4,6 @@ description: Build a new API connector or provider by matching the target repo's
 metadata:
   version: "1.0.0"
   origin: HyperCraft Core Distribution
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

@@ -3,8 +3,6 @@ name: skill-scout
 description: Search existing local, marketplace, GitHub, and web skill sources before creating a new skill. Use when the user wants to create, build, fork, or find a skill for a workflow.
 metadata:
   origin: HyperCraft Core Distribution
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

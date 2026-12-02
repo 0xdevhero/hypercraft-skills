@@ -3,11 +3,10 @@ name: agent-architecture-audit
 description: Full-stack diagnostic for agent and LLM applications. Audits the 12-layer agent stack for wrapper regression, memory pollution, tool discipline failures, hidden repair loops, and rendering corruption. Produces severity-ranked findings with code-first fixes. Essential for developers building agent applications, autonomous loops, or any LLM-powered feature. Use when an agent or LLM feature misbehaves and the failing layer is unknown, or before shipping an agent stack.
 metadata:
   origin: HyperCraft Core Distribution
-tools: Read, Write, Edit, Bash, Grep, Glob
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
+tools: Read, Write, Edit, Bash, Grep, Glob
+
 ---
 
 # Agent Architecture Audit

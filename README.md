@@ -159,14 +159,11 @@ python scripts/audit-humanizer.py
 python scripts/audit-humanizer.py path/to/document.md
 ```
 
-### 3. Watermark Remover (`scripts/scrub-watermarks.py`)
-Audit and clean residual third-party developer watermarks, handles, and promotional links from cloned repositories:
+### 3. Strict Quality & YAML Validator (`scripts/validate_hypercraft.py`)
+Validate all JSON manifests, strict YAML frontmatter (catching malformed YAML and duplicate keys), registry sync, and mandatory governance files:
 ```bash
-# Preview detections without modifying
-python scripts/scrub-watermarks.py path/to/repo --dry-run
-
-# Clean all files and rebrand
-python scripts/scrub-watermarks.py path/to/repo --brand "HyperCraft Core Team"
+# Run full strict validation
+python scripts/validate_hypercraft.py
 ```
 
 ---

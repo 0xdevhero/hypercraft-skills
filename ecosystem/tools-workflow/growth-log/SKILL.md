@@ -4,8 +4,6 @@ description: Write growth log entries that extract reusable patterns from comple
 metadata:
   version: 1.1.0
   origin: HyperCraft Core Distribution
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

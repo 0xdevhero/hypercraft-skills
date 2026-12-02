@@ -4,8 +4,6 @@ description: Instinct-based learning system that observes sessions via hooks, cr
 metadata:
   version: 2.1.0
   origin: HyperCraft Core Distribution
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

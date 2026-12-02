@@ -3,8 +3,6 @@ name: hyper-guide
 description: Answer questions about HyperCraft by reading the live repo surface — agents, skills, commands, hooks, rules, install profiles, and docs — instead of memory. Use when the user asks what HyperCraft includes, how to install or reset it, which skill or command fits a task, or how project onboarding works.
 metadata:
   origin: HyperCraft Core Distribution
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

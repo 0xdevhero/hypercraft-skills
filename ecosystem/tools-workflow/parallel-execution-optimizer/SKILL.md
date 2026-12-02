@@ -4,11 +4,10 @@ description: Speed up a task by turning it into a dependency graph of parallel l
 license: MIT
 metadata:
   origin: HyperCraft Core Distribution
-tools: Read, Write, Edit, Bash, Grep, Glob
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
+tools: Read, Write, Edit, Bash, Grep, Glob
+
 ---
 
 # Parallel Execution Optimizer

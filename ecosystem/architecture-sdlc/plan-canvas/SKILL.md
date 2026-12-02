@@ -4,8 +4,6 @@ description: Open plans and HTML artifacts in a local browser canvas where the h
 metadata:
   version: "1.0.0"
   origin: HyperCraft Core Distribution
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

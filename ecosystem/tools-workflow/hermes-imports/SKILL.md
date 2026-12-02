@@ -3,8 +3,6 @@ name: hermes-imports
 description: Convert local Hermes operator workflows into sanitized HyperCraft skills and release-pack artifacts. Use when preparing a Hermes workflow for public HyperCraft reuse without leaking private workspace state, credentials, or local-only paths.
 metadata:
   origin: HyperCraft Core Distribution
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

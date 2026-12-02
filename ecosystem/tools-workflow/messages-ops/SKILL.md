@@ -3,8 +3,6 @@ name: messages-ops
 description: Evidence-first live messaging workflow for HyperCraft. Use when the user wants to read texts or DMs, recover a recent one-time code, inspect a thread before replying, or prove which message source was actually checked.
 metadata:
   origin: HyperCraft Core Distribution
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

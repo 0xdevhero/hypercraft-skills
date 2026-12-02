@@ -3,8 +3,6 @@ name: agent-tools-cost-audit
 description: Evidence-first HyperCraft Tools burn and billing audit workflow. Use when investigating runaway PR creation, quota bypass, premium-model leakage, duplicate jobs, or GitHub App cost spikes in the HyperCraft Tools repo.
 metadata:
   origin: HyperCraft Core Distribution
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

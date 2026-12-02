@@ -11,8 +11,6 @@ description: Guides the process of analyzing, mapping, and documenting transform
 metadata:
   version: v1
   publisher: google
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

@@ -3,8 +3,6 @@ name: research-ops
 description: Evidence-first current-state research workflow for HyperCraft. Use when the user wants fresh facts, comparisons, enrichment, or a recommendation built from current public evidence and any supplied local context.
 metadata:
   origin: HyperCraft Core Distribution
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

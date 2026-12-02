@@ -4,8 +4,6 @@ description: Hunt for exploitable, bounty-worthy security issues in repositories
 metadata:
   version: "1.0.0"
   origin: HyperCraft Core Distribution
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

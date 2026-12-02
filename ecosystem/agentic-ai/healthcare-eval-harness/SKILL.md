@@ -4,8 +4,6 @@ description: Patient safety evaluation harness for healthcare application deploy
 metadata:
   version: "1.0.0"
   origin: HyperCraft Core Distribution
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

@@ -3,11 +3,10 @@ name: eval-harness
 description: Eval-driven development (EDD) framework for AI coding sessions — define capability and regression evals before coding, grade with code-based, model-based, rule, or human graders, and track pass@k and pass^k reliability. Use when defining pass/fail criteria for agent tasks, measuring agent reliability, building regression suites for prompt or agent changes, or benchmarking across model versions.
 metadata:
   origin: HyperCraft Core Distribution
-tools: Read, Write, Edit, Bash, Grep, Glob
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
+tools: Read, Write, Edit, Bash, Grep, Glob
+
 ---
 
 # Eval Harness Skill

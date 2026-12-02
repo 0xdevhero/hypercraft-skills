@@ -4,8 +4,6 @@ description: Run a six-phase verification of a Claude Code session's work — bu
 license: MIT
 metadata:
   origin: HyperCraft Core Distribution
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

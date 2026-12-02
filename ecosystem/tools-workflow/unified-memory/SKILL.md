@@ -3,8 +3,6 @@ name: unified-memory
 description: Share durable, inspectable context and handoffs between Claude, Codex, Hermes, Cursor, OpenCode, and other agents through the local HyperCraft Memory Vault. Use when an agent must save work state, transfer context, resume another agent's task, or search shared project knowledge.
 metadata:
   origin: HyperCraft Core Distribution
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

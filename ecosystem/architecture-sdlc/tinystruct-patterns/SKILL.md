@@ -4,8 +4,6 @@ description: Expert guidance for developing with the tinystruct Java framework. 
 metadata:
   origin: HyperCraft Core Distribution
   upstream: tinystruct==1.7.34
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

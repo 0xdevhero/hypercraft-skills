@@ -4,8 +4,6 @@ description: Read-only Itô basket and prediction-market data skill. Index the l
 metadata:
   origin: HyperCraft Core Distribution
   aliases: ito-basket-compare, ito-market-intelligence, ito-data-atlas-agent, ito-trade-planner
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

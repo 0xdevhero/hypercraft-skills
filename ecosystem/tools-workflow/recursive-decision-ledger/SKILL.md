@@ -4,11 +4,10 @@ description: Run repeated rollouts ("Prime Gauss" style recursive prompting) whi
 license: MIT
 metadata:
   origin: HyperCraft Core Distribution
-tools: Read, Write, Edit, Bash, Grep, Glob
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
+tools: Read, Write, Edit, Bash, Grep, Glob
+
 ---
 
 # Recursive Decision Ledger

@@ -3,11 +3,10 @@ name: inherit-legacy-style
 description: Prevent AI style drift on legacy projects by scanning the codebase for implicit conventions, resolving conflicts with the operator one at a time, and writing an enforceable .ai-style-rules.md (Golden Files, naming rules, DONTs) plus an optional CLAUDE.md hook. Use when onboarding an AI agent onto a hand-written legacy codebase or extracting a project's unwritten coding rules.
 metadata:
   origin: HyperCraft Core Distribution
-allowed-tools: Read, Glob, Grep, Bash, Edit, Write, AskUserQuestion
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
+allowed-tools: Read, Glob, Grep, Bash, Edit, Write, AskUserQuestion
+
 ---
 
 # Inherit Legacy Style

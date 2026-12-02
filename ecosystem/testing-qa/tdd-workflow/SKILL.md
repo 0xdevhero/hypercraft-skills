@@ -4,8 +4,6 @@ description: "Test-driven development workflow: write a failing test first, watc
 argument-hint: <path/to/*.plan.md>
 metadata:
   origin: HyperCraft Core Distribution
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

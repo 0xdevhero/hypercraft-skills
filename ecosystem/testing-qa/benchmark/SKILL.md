@@ -4,8 +4,6 @@ description: Measure performance baselines and detect regressions across browser
 license: MIT
 metadata:
   origin: HyperCraft Core Distribution
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

@@ -1,6 +1,6 @@
 ---
 name: trading-risk-management
-description: Capital preservation framework: Kelly Criterion position sizing, fixed fractional risk, portfolio heat, correlated asset exposure caps, and automated emergency kill switch. Use when calculating trade sizes, auditing portfolio risk, or setting hard stop levels.
+description: "Capital preservation framework: Kelly Criterion position sizing, fixed fractional risk, portfolio heat, correlated asset exposure caps, and automated emergency kill switch. Use when calculating trade sizes, auditing portfolio risk, or setting hard stop levels."
 metadata:
   version: "1.0.0"
   author: HyperCraft Core Team

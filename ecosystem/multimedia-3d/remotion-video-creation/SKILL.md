@@ -3,8 +3,6 @@ name: remotion-video-creation
 description: Best practices for Remotion - Video creation in React. 29 domain-specific rules covering 3D, animations, audio, captions, charts, transitions, and more. Use when building video in React with Remotion — animations, audio, captions, charts, or transitions.
 metadata:
   tags: remotion, video, react, animation, composition, three.js, lottie
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

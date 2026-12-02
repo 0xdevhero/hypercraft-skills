@@ -4,8 +4,6 @@ description: Inspect the availability of ML training on a completed Itô compute
 metadata:
   origin: HyperCraft Core Distribution
   status: scaffold
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

@@ -4,8 +4,6 @@ description: Manage a file-based epic → story → sprint development loop with
 metadata:
   origin: HyperCraft Core Distribution
   inspired-by: bmad-method (bmad-create-epics-and-stories, bmad-dev-story, bmad-sprint-planning)
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

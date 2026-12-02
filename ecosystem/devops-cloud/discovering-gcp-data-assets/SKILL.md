@@ -21,8 +21,6 @@ license: Apache-2.0
 metadata:
   version: v4
   publisher: google
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

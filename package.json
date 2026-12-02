@@ -2,9 +2,10 @@
   "name": "hypercraft-skills",
   "version": "1.0.0",
   "description": "The unified autonomous engineering suite for AI agents",
-  "main": "index.js",
+  "private": true,
   "scripts": {
-    "test": "python scripts/lint-skills.py"
+    "test": "python scripts/validate_hypercraft.py",
+    "lint": "python scripts/lint-skills.py"
   },
   "keywords": [
     "agent-skills",

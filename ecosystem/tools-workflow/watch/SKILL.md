@@ -5,8 +5,6 @@ license: MIT
 allowed-tools: Bash, Read, AskUserQuestion
 metadata:
   version: "0.3.2"
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

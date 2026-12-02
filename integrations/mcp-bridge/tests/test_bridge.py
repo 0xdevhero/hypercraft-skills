@@ -113,3 +113,37 @@ def test_catalog_rejects_path_escaping_root(tmp_path):
     catalog = HyperCraftCatalog(repo)
     with pytest.raises(ValueError):
         catalog._safe_read(outside, max_chars=1000)
+
+
+def test_workspace_does_not_create_missing_root(tmp_path):
+    missing = tmp_path / "does-not-exist"
+    with pytest.raises(FileNotFoundError):
+        ReadOnlyWorkspace(missing)
+    assert not missing.exists()
+
+
+def test_workspace_inspect_prunes_ignored_dirs(tmp_path):
+    (tmp_path / "src").mkdir()
+    (tmp_path / "src" / "app.py").write_text("x = 1\n", encoding="utf-8")
+    (tmp_path / "node_modules" / "pkg").mkdir(parents=True)
+    (tmp_path / "node_modules" / "pkg" / "index.js").write_text("module.exports = 1;\n", encoding="utf-8")
+    ws = ReadOnlyWorkspace(tmp_path)
+    result = ws.inspect(".")
+    paths = [e["path"] for e in result["entries"]]
+    assert "src/app.py" in paths
+    assert not any("node_modules" in p for p in paths)
+
+
+def test_workspace_rejects_symlink_inside_root(tmp_path):
+    import os
+
+    target = tmp_path / "real.txt"
+    target.write_text("hello", encoding="utf-8")
+    link = tmp_path / "link.txt"
+    try:
+        os.symlink(target, link)
+    except OSError:
+        pytest.skip("Symlink creation requires elevated privileges on this Windows host")
+    ws = ReadOnlyWorkspace(tmp_path)
+    with pytest.raises(ValueError, match="Symlink"):
+        ws.read_text("link.txt")

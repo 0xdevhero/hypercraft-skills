@@ -3,8 +3,6 @@ name: email-ops
 description: Evidence-first mailbox triage, drafting, send verification, and sent-mail-safe follow-up workflow for HyperCraft. Use when the user wants to organize email, draft or send through the real mail surface, or prove what landed in Sent.
 metadata:
   origin: HyperCraft Core Distribution
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

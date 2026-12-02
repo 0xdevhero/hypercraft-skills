@@ -4,8 +4,6 @@ description: Simulate a collaborative dev team session where multiple role-based
 metadata:
   origin: HyperCraft Core Distribution
   inspired-by: bmad-method (party mode)
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

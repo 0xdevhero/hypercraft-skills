@@ -4,8 +4,6 @@ description: Stop hook that blocks Claude from finishing until quality checks pa
 metadata:
   version: 1.1.1
   origin: HyperCraft Core Distribution
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

@@ -4,8 +4,6 @@ description: Clinical Decision Support System (CDSS) development patterns. Drug 
 metadata:
   version: "1.0.0"
   origin: HyperCraft Core Distribution
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

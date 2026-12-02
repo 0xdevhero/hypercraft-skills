@@ -7,8 +7,6 @@ description: Provides BigQuery SQL query optimization techniques, execution best
 metadata:
   version: v2
   publisher: google
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---

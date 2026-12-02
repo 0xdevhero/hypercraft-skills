@@ -5,8 +5,6 @@ metadata:
   origin: HyperCraft Core Distribution
   status: scaffold
   aliases: ito-serve, hosted-open-weights
-
-metadata:
   author: HyperCraft Core Team
   license: Apache-2.0
 ---
