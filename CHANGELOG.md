@@ -1,4 +1,14 @@
-# HyperCraft Engineering 1.0.0
+# Changelog
+
+## 1.0.1 — 2026-12-02
+
+- **Repository Structure:** Reorganized root governance docs into `docs/governance/` and build/test reports into `docs/reports/`; renamed `HYPERCRAFT_ENGINEERING_README.md` to `docs/ARCHITECTURE.md` and `CHANGELOG_HYPERCRAFT.md` to `CHANGELOG.md`.
+- **YAML & Registry Integrity:** Added strict YAML frontmatter parser (`src/hypercraft_quality/frontmatter.py`), repaired 1 malformed YAML skill (`trading-risk-management`) and 287 duplicate top-level `metadata:` blocks across `ecosystem/`, and rebuilt `.hypercraft/registry.json` (fixing 87 previously corrupted multiline descriptions).
+- **Security Hardening:** Fixed symlink-check ordering in `core.safe_skill_text()` and `ReadOnlyWorkspace.resolve()`, fixed word-boundary risk classification, enforced duplicate skill-name rejection, pinned `chrome-devtools-mcp@1.15.0` in `mcp_config.json`, and removed `scripts/scrub-watermarks.py`.
+- **Performance & Read-Only Guarantees:** Pruned ignored directories (`.git`, `node_modules`, `.venv`) via `os.walk` in `ReadOnlyWorkspace.inspect()` and prevented `ReadOnlyWorkspace.__init__` from creating missing directories.
+- **CI & Validation:** Upgraded `scripts/validate_hypercraft.py` to strict YAML/JSON/registry/governance validation, made `scripts/lint-skills.py` a thin wrapper, and wired both pytest suites and routing evaluations into `.github/workflows/verify.yml`.
+
+## 1.0.0
 
 - Added quality constitution, engineering standards, skill contract, quality gates, and routing policy.
 - Added generated Skill registry and inventory.

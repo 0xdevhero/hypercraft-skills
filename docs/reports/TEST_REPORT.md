@@ -1,19 +1,19 @@
-# Test and verification report
+# Test and Verification Report
 
-Date: 2026-11-28
+Date: 2026-12-02
 
 ## Verified in this build environment
 
-- Framework unit tests: `PYTHONPATH=src python -m pytest -q` — 7 passed.
-- Skill frontmatter presence check: `python scripts/validate_hypercraft.py` — 519 indexed, 0 findings for the validator's required frontmatter fields.
-- Registry load and sample routing smoke test: 519 records loaded; authentication/security task classified high risk; governance files surfaced.
-- Source archive integrity: original ZIP was read-only; the build is a separate directory/archive.
+- **Strict YAML, JSON, Registry & Governance Validation:** `python scripts/validate_hypercraft.py` — **519 indexed, 519 on disk, 0 findings** (validates strict YAML frontmatter with duplicate-key detection, all core JSON manifests, registry sync, dependency targets, and mandatory governance files).
+- **Core Framework Unit & Routing Evaluation Tests:** `PYTHONPATH=src python -m pytest tests/test_quality.py -v` — **10 passed, 1 skipped** (the `os.symlink()` regression test is skipped on unprivileged Windows shells and executes automatically on Ubuntu CI).
+- **Optional MCP Bridge Unit Tests:** `python -m pytest integrations/mcp-bridge/tests/test_bridge.py -v` — **11 passed, 1 skipped** (same Windows symlink privilege note).
+- **MCP Bridge Catalog & Server Audit:** `HyperCraftCatalog.audit()` & `create_server()` verified **519 skills, 76 agents, 0 duplicate `metadata:` blocks, 0 malformed YAML files, 0 missing/corrupted descriptions**.
+- **CLI Routing Smoke Check:** `python -m hypercraft_quality.cli route "Build a secure Python REST API" --limit 3` — verified `risk: high`, `docs/governance/QUALITY_CONSTITUTION.md` & `docs/governance/QUALITY_GATES.md` surfaced, and token budget enforced.
 
 ## Not verified / known limitations
 
-- Running pytest over every upstream directory before adding scoped `testpaths` collected 23 errors. The upstream tree contains overlapping test module names and tests that expect their original parent repository layout / omitted sibling packages. These are preserved source tests, not failures in the new framework package. The framework's own isolated test suite passes.
-- The frontmatter validator checks required fields and delimiters; it is not a full YAML schema validator and does not automatically repair duplicate YAML keys.
-- Skill tier assignment is heuristic/advisory. A maintainer must curate mandatory/recommended/optional labels and semantic duplicates before publishing a stable policy.
-- Routing is lexical, not embedding/LLM semantic routing. Token cost is an estimate, not a target-model tokenizer measurement.
-- Antigravity live discovery/activation and the optional MCP bridge protocol handshake were not tested in a running IDE/client.
-- No bundled upstream scripts were automatically executed. Review them individually before use.
+- Running pytest over every upstream `ecosystem/` directory without `pyproject.toml` `testpaths = ["tests"]` collects unrelated upstream tests that expect their original standalone repository layouts.
+- Skill tier assignment is heuristic/advisory. A maintainer should curate mandatory/recommended/optional labels and semantic duplicates as the catalog evolves.
+- Routing is lexical, not embedding/LLM semantic routing. Token cost is a `byte/4` estimate, not a target-model tokenizer measurement.
+- Live Antigravity IDE discovery/activation and end-to-end stdio MCP client handshake were not executed inside a live IDE session in this environment.
+- No bundled upstream scripts under `ecosystem/` were automatically executed. Inspect them individually before use.

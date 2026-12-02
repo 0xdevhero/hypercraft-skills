@@ -5,9 +5,9 @@
 
 [![CI](https://github.com/0xdevhero/hypercraft-skills/actions/workflows/verify.yml/badge.svg)](https://github.com/0xdevhero/hypercraft-skills/actions)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
-[![Skills: 511 Enterprise](https://img.shields.io/badge/Skills-511_Enterprise_Packs-brightgreen.svg)](#-ecosystem-domains-skillsecosystem)
+[![Skills: 519 Enterprise](https://img.shields.io/badge/Skills-519_Enterprise_Packs-brightgreen.svg)](#-ecosystem-domains-ecosystem)
 [![Token Savings: 98%](https://img.shields.io/badge/Token_Savings-98%25_Less_Context-blue.svg)](#-why-hypercraft-the-token-crisis-solved)
-[![Trading: Quant & SMC](https://img.shields.io/badge/Trading-Quant_%26_SMC_Suite-gold.svg)](#-trading--quant-suite-skillsecosystemtrading)
+[![Trading: Quant & SMC](https://img.shields.io/badge/Trading-Quant_%26_SMC_Suite-gold.svg)](#-trading--quant-suite-ecosystemtrading)
 [![Agents: 76 Specialists](https://img.shields.io/badge/Agents-76_Specialist_Personas-orange.svg)](#-specialized-agent-roster-agents)
 [![Sponsor: 0xdevhero](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ff69b4.svg)](https://github.com/sponsors/0xdevhero)
 [![Patreon](https://img.shields.io/badge/Patreon-MdHussainurRahmanHero-FF424D.svg?logo=patreon&logoColor=white)](https://www.patreon.com/c/MdHussainurRahmanHero)
@@ -23,7 +23,7 @@ When developers dump hundreds of individual skill files into AI coding agent env
 2. **Silently Dropped Skills:** Coding agent runners hit strict context budget limits and silently drop over half of your installed skills without warning.
 3. **Attention Dilution:** When an LLM evaluates 400 competing descriptions simultaneously, decision quality degrades, leading to hallucinated arguments and incorrect tools.
 
-**HyperCraft solves this by restructuring 511 skills into a two-tier hybrid architecture:**
+**HyperCraft solves this by restructuring 519 skills into a two-tier hybrid architecture:**
 
 | Evaluation Metric | Traditional Flat Setup (500+ Skills) | HyperCraft Hybrid Architecture | Developer Benefit |
 |---|:---:|:---:|---|
@@ -53,7 +53,7 @@ flowchart TD
     subgraph T2 ["🌐 TIER 2: ON-DISK DYNAMIC RETRIEVAL (0 Prompt Tokens)"]
         direction TB
         SearchCLI["🔍 Local Search Engine: scripts/search-skills.py"]
-        DomainPacks["382 Specialized Skills across 13 Categorized Ecosystem Packs"]
+        DomainPacks["504 Specialized Skills across 14 Categorized Ecosystem Packs"]
         SearchCLI --- DomainPacks
     end
     
@@ -69,7 +69,7 @@ flowchart TD
     Humanizer --> Output
 ```
 
-📖 **[Read the Full Technical Architecture Guide (docs/HOW_IT_WORKS.md)](docs/HOW_IT_WORKS.md)**
+📖 **Documentation:** [How It Works](docs/HOW_IT_WORKS.md) · [Architecture & CLI](docs/ARCHITECTURE.md) · [Governance & Quality Gates](docs/governance/QUALITY_CONSTITUTION.md) · [Optional MCP Bridge](integrations/mcp-bridge/README.md) · [Test Report](docs/reports/TEST_REPORT.md)
 
 ---
 
@@ -113,7 +113,7 @@ A production-grade algorithmic and quantitative trading suite for AI agents:
 
 ## 🌐 Ecosystem Domains (`ecosystem/`)
 
-HyperCraft categorizes 501 specialized domain skills across 14 engineering disciplines:
+HyperCraft categorizes 504 specialized domain skills across 14 engineering disciplines (plus 15 core workflow & entrypoint skills in `skills/`, totaling **519 indexed skills**):
 
 - **`trading/`**: 10 Quant, algorithmic trading, exchange execution, and bot security skills.
 - **`languages/`**: 41 skills covering Python, Go, Rust, Dart, Flutter, Swift, Kotlin, C++, C#, and Modern Perl.
@@ -121,12 +121,12 @@ HyperCraft categorizes 501 specialized domain skills across 14 engineering disci
 - **`databases/`**: 9 skills covering PostgreSQL, MySQL, Redis, ClickHouse, Cloud Databases, BigQuery, and JPA/Hibernate.
 - **`devops-cloud/`**: 25 skills for Docker, Kubernetes, CI/CD pipelines, GCP Observability, Uncloud, Cisco IOS, and Homelab.
 - **`security/`**: 10 skills covering Deep Auth, BOLA, JWT, CORS, Rate-Limiting, and HIPAA compliance.
-- **`multimedia-3d/`**: 12 skills for Three.js WebGL, GSAP, Framer Motion, Spline 3D, Remotion, and Manim.
+- **`multimedia-3d/`**: 13 skills for Three.js WebGL, GSAP, Framer Motion, Spline 3D, Remotion, and Manim.
 - **`agentic-ai/`**: 45 skills for Autonomous loops, DevFleet, DMUX multi-agent worktrees, Antigravity SDK, and autonomous runtime systems.
 - **`science-bio/`**: 53 skills for PubChem, ChEMBL, AlphaFold, Biomolecular Viewer, ClinVar, GTEx, and NCBI pipelines.
 - **`testing-qa/`**: 21 skills for Playwright E2E, Windows native desktop UI automation, and CodeScene Health.
-- **`architecture-sdlc/`**: 33 skills for Clean Architecture, Hexagonal patterns, API contracts, and ADRs.
-- **`frontend-ui/`**: 18 skills for Hallmark anti-AI design, Accessible components, Tailwindcss-motion, and React Bits dynamic canvases.
+- **`architecture-sdlc/`**: 34 skills for Clean Architecture, Hexagonal patterns, API contracts, and ADRs.
+- **`frontend-ui/`**: 19 skills for Hallmark anti-AI design, Accessible components, Tailwindcss-motion, and React Bits dynamic canvases.
 - **`tools-workflow/`**: 167 skills for Chrome DevTools, Google Workspace, Git workflows, Jira integration, Conventional Commits, and token tracking.
 - **`backend-api/`**: 1 core pattern skill for production API design.
 
