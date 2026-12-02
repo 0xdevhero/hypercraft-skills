@@ -40,33 +40,35 @@ When developers dump hundreds of individual skill files into AI coding agent env
 ```mermaid
 flowchart TD
     User(["👤 USER / OPERATOR PROMPT"])
-    
-    subgraph T1 ["⚡ TIER 1: THE CORE 10 MASTER PACKS (< 500 Tokens)"]
+
+    subgraph T1 ["⚡ TIER 1: CORE WORKFLOW & GOVERNANCE (< 500 Tokens)"]
         direction TB
-        CoreDesc["Always active in system context • Guides universal SDLC workflows"]
-        CoreLoop["Plan ➔ Diagram ➔ UI Craft ➔ TDD ➔ Build ➔ Verify ➔ Simplify ➔ Security ➔ Ship"]
-        CoreDesc --- CoreLoop
+        Gov["📜 Mandatory Contract: AGENTS.md & docs/governance/"]
+        CoreLoop["🔄 10 Core Packs: Plan ➔ Diagram ➔ UI Intelligence ➔ UI Craft ➔ TDD ➔ Build ➔ Verify ➔ Simplify ➔ Security ➔ Ship"]
+        Agents["🤖 76 Specialist Personas (agents/)"]
+        Gov --- CoreLoop --- Agents
     end
-    
-    Decision{"Need Deep-Domain Rules?<br/><i>(Trading, Flutter, Django, K8s, etc.)</i>"}
-    
+
+    Decision{"Need Deep-Domain Rules or Project Inspection?"}
+
     subgraph T2 ["🌐 TIER 2: ON-DISK DYNAMIC RETRIEVAL (0 Prompt Tokens)"]
         direction TB
-        SearchCLI["🔍 Local Search Engine: scripts/search-skills.py"]
-        DomainPacks["503 Specialized Skills across 14 Categorized Ecosystem Packs"]
-        SearchCLI --- DomainPacks
+        Router["🧭 Quality Router: hypercraft route (.hypercraft/registry.json + risk/budget/deps)"]
+        SearchCLI["🔍 Fast Search: scripts/search-skills.py & Optional Read-Only MCP Bridge"]
+        DomainPacks["📦 503 Specialized Skills across 14 Ecosystem Domains"]
+        Router --- SearchCLI --- DomainPacks
     end
-    
-    Humanizer["🛡️ HUMANIZER QUALITY GATE: scripts/audit-humanizer.py<br/>Asserts generated prose and docs are free of robotic AI tells"]
-    
+
+    Gate["🛡️ VERIFICATION & QUALITY GATE: validate_hypercraft.py + pytest + QUALITY_GATES.md (+ optional audit-humanizer.py)"]
+
     Output(["🚀 Production-Grade Implementation & Verified Release"])
 
     User --> T1
     T1 --> Decision
-    Decision -->|Yes: Query On-Demand in <50ms| T2
-    Decision -->|Standard SDLC Flow| Humanizer
-    T2 --> Humanizer
-    Humanizer --> Output
+    Decision -->|"Yes: Retrieve On-Demand"| T2
+    Decision -->|"Standard SDLC Flow"| Gate
+    T2 --> Gate
+    Gate --> Output
 ```
 
 📖 **Documentation:** [How It Works](docs/HOW_IT_WORKS.md) · [Architecture & CLI](docs/ARCHITECTURE.md) · [Governance & Quality Gates](docs/governance/QUALITY_CONSTITUTION.md) · [Optional MCP Bridge](integrations/mcp-bridge/README.md) · [Test Report](docs/reports/TEST_REPORT.md)
