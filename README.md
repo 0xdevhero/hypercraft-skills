@@ -5,7 +5,7 @@
 
 [![CI](https://github.com/0xdevhero/hypercraft-skills/actions/workflows/verify.yml/badge.svg)](https://github.com/0xdevhero/hypercraft-skills/actions)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
-[![Skills: 519 Enterprise](https://img.shields.io/badge/Skills-519_Enterprise_Packs-brightgreen.svg)](#-ecosystem-domains-ecosystem)
+[![Skills: 518 Enterprise](https://img.shields.io/badge/Skills-518_Enterprise_Packs-brightgreen.svg)](#-ecosystem-domains-ecosystem)
 [![Token Savings: 98%](https://img.shields.io/badge/Token_Savings-98%25_Less_Context-blue.svg)](#-why-hypercraft-the-token-crisis-solved)
 [![Trading: Quant & SMC](https://img.shields.io/badge/Trading-Quant_%26_SMC_Suite-gold.svg)](#-trading--quant-suite-ecosystemtrading)
 [![Agents: 76 Specialists](https://img.shields.io/badge/Agents-76_Specialist_Personas-orange.svg)](#-specialized-agent-roster-agents)
@@ -23,7 +23,7 @@ When developers dump hundreds of individual skill files into AI coding agent env
 2. **Silently Dropped Skills:** Coding agent runners hit strict context budget limits and silently drop over half of your installed skills without warning.
 3. **Attention Dilution:** When an LLM evaluates 400 competing descriptions simultaneously, decision quality degrades, leading to hallucinated arguments and incorrect tools.
 
-**HyperCraft solves this by restructuring 519 skills into a two-tier hybrid architecture:**
+**HyperCraft solves this by restructuring 518 skills into a two-tier hybrid architecture:**
 
 | Evaluation Metric | Traditional Flat Setup (500+ Skills) | HyperCraft Hybrid Architecture | Developer Benefit |
 |---|:---:|:---:|---|
@@ -53,7 +53,7 @@ flowchart TD
     subgraph T2 ["🌐 TIER 2: ON-DISK DYNAMIC RETRIEVAL (0 Prompt Tokens)"]
         direction TB
         SearchCLI["🔍 Local Search Engine: scripts/search-skills.py"]
-        DomainPacks["504 Specialized Skills across 14 Categorized Ecosystem Packs"]
+        DomainPacks["503 Specialized Skills across 14 Categorized Ecosystem Packs"]
         SearchCLI --- DomainPacks
     end
     
@@ -113,7 +113,7 @@ A production-grade algorithmic and quantitative trading suite for AI agents:
 
 ## 🌐 Ecosystem Domains (`ecosystem/`)
 
-HyperCraft categorizes 504 specialized domain skills across 14 engineering disciplines (plus 15 core workflow & entrypoint skills in `skills/`, totaling **519 indexed skills**):
+HyperCraft categorizes 503 specialized domain skills across 14 engineering disciplines (plus 15 core workflow & entrypoint skills in `skills/`, totaling **518 indexed skills**):
 
 - **`trading/`**: 10 Quant, algorithmic trading, exchange execution, and bot security skills.
 - **`languages/`**: 41 skills covering Python, Go, Rust, Dart, Flutter, Swift, Kotlin, C++, C#, and Modern Perl.
@@ -127,7 +127,7 @@ HyperCraft categorizes 504 specialized domain skills across 14 engineering disci
 - **`testing-qa/`**: 21 skills for Playwright E2E, Windows native desktop UI automation, and CodeScene Health.
 - **`architecture-sdlc/`**: 34 skills for Clean Architecture, Hexagonal patterns, API contracts, and ADRs.
 - **`frontend-ui/`**: 19 skills for Hallmark anti-AI design, Accessible components, Tailwindcss-motion, and React Bits dynamic canvases.
-- **`tools-workflow/`**: 167 skills for Chrome DevTools, Google Workspace, Git workflows, Jira integration, Conventional Commits, and token tracking.
+- **`tools-workflow/`**: 166 skills for Chrome DevTools, Google Workspace, Git workflows, Jira integration, Conventional Commits, and token tracking.
 - **`backend-api/`**: 1 core pattern skill for production API design.
 
 ---
