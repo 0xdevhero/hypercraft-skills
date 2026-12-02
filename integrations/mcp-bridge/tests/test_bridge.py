@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from pathlib import Path
+import os
 import pytest
 from hypercraft_engineering_mcp.frontmatter import parse_frontmatter
 from hypercraft_engineering_mcp.catalog import HyperCraftCatalog
@@ -135,8 +135,6 @@ def test_workspace_inspect_prunes_ignored_dirs(tmp_path):
 
 
 def test_workspace_rejects_symlink_inside_root(tmp_path):
-    import os
-
     target = tmp_path / "real.txt"
     target.write_text("hello", encoding="utf-8")
     link = tmp_path / "link.txt"

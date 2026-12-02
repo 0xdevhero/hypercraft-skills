@@ -1,0 +1,22 @@
+{
+  "include": [
+    "src",
+    "tests",
+    "scripts",
+    "integrations/mcp-bridge/hypercraft_engineering_mcp",
+    "integrations/mcp-bridge/tests"
+  ],
+  "exclude": [
+    "ecosystem",
+    "**/.venv",
+    "**/__pycache__",
+    "**/.pytest_cache"
+  ],
+  "extraPaths": [
+    "src",
+    "integrations/mcp-bridge"
+  ],
+  "venvPath": "integrations/mcp-bridge",
+  "venv": ".venv",
+  "pythonVersion": "3.11"
+}
