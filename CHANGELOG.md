@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/0xdevhero/hypercraft-skills/compare/v1.0.2...v1.1.0) (2026-12-03)
+
+
+### Features
+
+* **agents:** add 4 native specialist subagents and 4 domain personas ([0af48e5](https://github.com/0xdevhero/hypercraft-skills/commit/0af48e52033566498d9f641a8e82a71b9c844d88))
+
 ## [1.0.2](https://github.com/0xdevhero/hypercraft-skills/compare/v1.0.1...v1.0.2) (2026-12-03)
 
 
