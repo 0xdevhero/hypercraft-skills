@@ -1,3 +1,9 @@
+---
+name: hypercraft-protocol
+description: Always-on HyperCraft Autonomous Engineering & Quant Trading activation protocol for 76 specialist personas, universal SDLC quality loop, and on-demand ecosystem retrieval.
+trigger: always_on
+---
+
 # HyperCraft Autonomous Activation Protocol & Runtime Rules
 
 This environment is powered by the **HyperCraft Autonomous Engineering & Quant Trading Suite** (`0xdevhero/hypercraft-skills`).
