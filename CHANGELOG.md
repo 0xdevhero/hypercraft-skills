@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.0.2](https://github.com/0xdevhero/hypercraft-skills/compare/v1.0.1...v1.0.2) (2026-12-03)
+
+
+### Bug Fixes
+
+* **security:** enforce least-privilege CI permissions and GitHub security advisories ([350a911](https://github.com/0xdevhero/hypercraft-skills/commit/350a911cdeefe4ded9a1787e5dd52eb8b2c907e7))
+* **windows:** enforce UTF-8 stdout in CLI scripts and CI for Windows runners ([84072e0](https://github.com/0xdevhero/hypercraft-skills/commit/84072e0bce92551d8956164839c755602918e861))
+
+
+### Documentation
+
+* **readme:** sync total skill count to 519 (16 core + 503 ecosystem) ([2ef0019](https://github.com/0xdevhero/hypercraft-skills/commit/2ef0019751e3c25bf583273e88b66083be2b2b72))
+
 ## 1.0.1 — 2026-12-02
 
 - **Repository Structure:** Reorganized root governance docs into `docs/governance/` and build/test reports into `docs/reports/`; renamed `HYPERCRAFT_ENGINEERING_README.md` to `docs/ARCHITECTURE.md` and `CHANGELOG_HYPERCRAFT.md` to `CHANGELOG.md`.
