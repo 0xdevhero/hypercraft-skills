@@ -8,7 +8,7 @@
 [![Skills: 518 Enterprise](https://img.shields.io/badge/Skills-518_Enterprise_Packs-brightgreen.svg)](#-ecosystem-domains-ecosystem)
 [![Token Savings: 98%](https://img.shields.io/badge/Token_Savings-98%25_Less_Context-blue.svg)](#-why-hypercraft-the-token-crisis-solved)
 [![Trading: Quant & SMC](https://img.shields.io/badge/Trading-Quant_%26_SMC_Suite-gold.svg)](#-trading--quant-suite-ecosystemtrading)
-[![Agents: 76 Specialists](https://img.shields.io/badge/Agents-76_Specialist_Personas-orange.svg)](#-specialized-agent-roster-agents)
+[![Agents: 75 Specialists](https://img.shields.io/badge/Agents-75_Specialist_Personas-orange.svg)](#-specialized-agent-roster-agents)
 [![Sponsor: 0xdevhero](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ff69b4.svg)](https://github.com/sponsors/0xdevhero)
 [![Patreon](https://img.shields.io/badge/Patreon-MdHussainurRahmanHero-FF424D.svg?logo=patreon&logoColor=white)](https://www.patreon.com/c/MdHussainurRahmanHero)
 [![Platforms](https://img.shields.io/badge/Platforms-Antigravity%20%7C%20Claude%20Code%20%7C%20Cursor%20%7C%20Codex-blueviolet.svg)](#-installation--quickstart)
@@ -45,7 +45,7 @@ flowchart TD
         direction TB
         Gov["📜 Mandatory Contract: AGENTS.md & docs/governance/"]
         CoreLoop["🔄 10 Core Packs: Plan ➔ Diagram ➔ UI Intelligence ➔ UI Craft ➔ TDD ➔ Build ➔ Verify ➔ Simplify ➔ Security ➔ Ship"]
-        Agents["🤖 76 Specialist Personas (agents/)"]
+        Agents["🤖 75 Specialist Personas (agents/)"]
         Gov --- CoreLoop --- Agents
     end
 
@@ -172,7 +172,7 @@ python scripts/validate_hypercraft.py
 
 ## 🤖 Specialized Agent Roster (`agents/`)
 
-HyperCraft ships with **76 autonomous, specialized agent personas** across architecture, multi-language code review, build resolution, and application security:
+HyperCraft ships with **75 autonomous, specialized agent personas** across architecture, multi-language code review, build resolution, and application security:
 
 ### 👑 Core Master Personas
 | Persona | Role | Focus |
@@ -182,12 +182,12 @@ HyperCraft ships with **76 autonomous, specialized agent personas** across archi
 | **`hyper-security-auditor`** | Lead AppSec Engineer | OWASP Top 10, financial prompt injection, threat modeling, and cryptographic integrity. |
 | **`hyper-reviewer`** | Principal Code Reviewer | Cyclomatic reduction, memory leak detection, immutability, and zero regression. |
 
-### 🛠️ Specialized Full-Stack Roster (72 Agents)
+### 🛠️ Specialized Full-Stack Roster (71 Agents)
 - **Language Reviewers (11)**: `typescript-reviewer`, `python-reviewer`, `go-reviewer`, `rust-reviewer`, `swift-reviewer`, `kotlin-reviewer`, `cpp-reviewer`, `csharp-reviewer`, `php-reviewer`, `ruby-reviewer`, `bengali-reviewer`.
 - **Framework & Database Reviewers (8)**: `react-reviewer`, `vue-reviewer`, `django-reviewer`, `fastapi-reviewer`, `flutter-reviewer`, `database-reviewer`, `mle-reviewer`, `healthcare-reviewer`.
 - **Compiler & Build Error Resolvers (11)**: `build-error-resolver`, `react-build-resolver`, `go-build-resolver`, `rust-build-resolver`, `swift-build-resolver`, `kotlin-build-resolver`, `dart-build-resolver`, `cpp-build-resolver`, `django-build-resolver`, `java-build-resolver`, `pytorch-build-resolver`.
 - **Quality, TDD & Security (14)**: `tdd-guide`, `security-reviewer`, `silent-failure-hunter`, `performance-optimizer`, `pr-test-analyzer`, `commit-reviewer`, `e2e-runner`, `refactor-cleaner`, `spec-miner`, `chief-of-staff`, `planner`, `code-explorer`, `code-simplifier`, `doc-updater`.
-- **Domain Specialists (28)**: `firestore-rules-author`, `flutter_a11y_agent`, `network-architect`, `network-config-reviewer`, `network-troubleshooter`, `homelab-architect`, `seo-specialist`, `marketing-agent`, `rag-pipeline-reviewer`, `harness-optimizer`, `loop-operator`, `agent-evaluator`, `gan-planner`, `gan-generator`, `gan-evaluator`, and more.
+- **Domain Specialists (27)**: `flutter_a11y_agent`, `network-architect`, `network-config-reviewer`, `network-troubleshooter`, `homelab-architect`, `seo-specialist`, `marketing-agent`, `rag-pipeline-reviewer`, `harness-optimizer`, `loop-operator`, `agent-evaluator`, `gan-planner`, `gan-generator`, `gan-evaluator`, and more.
 
 ---
 

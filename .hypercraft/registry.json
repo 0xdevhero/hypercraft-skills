@@ -3602,7 +3602,7 @@
     },
     {
       "name": "rules",
-      "description": "Activate the HyperCraft Autonomous Engineering & Quant Trading runtime rules, 76 specialist agent persona routing, universal SDLC quality loop, and mandatory governance gates. Also triggered by the /rules slash command.",
+      "description": "Activate the HyperCraft Autonomous Engineering & Quant Trading runtime rules, 75 specialist agent persona routing, universal SDLC quality loop, and mandatory governance gates. Also triggered by the /rules slash command.",
       "path": "skills/rules/SKILL.md",
       "estimated_tokens": 422,
       "tier": "recommended"
