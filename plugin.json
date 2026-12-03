@@ -21,7 +21,6 @@
   ],
   "suggestedPrompts": [
     "Plan a new feature using hyper-plan with a structured capability map and task breakdown",
-    "Create a publication-grade system architecture diagram with hyper-diagram",
     "Design a modern dark-mode dashboard UI without AI slop using hyper-ui-craft",
     "Audit and harden our backend API endpoints against OWASP Top 10 using hyper-security"
   ]

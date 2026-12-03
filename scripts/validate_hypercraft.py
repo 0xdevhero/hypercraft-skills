@@ -27,7 +27,7 @@ from hypercraft_quality.frontmatter import parse_frontmatter  # noqa: E402
 
 JSON_TARGETS = [
     "plugin.json",
-    "mcp_config.json",
+    "config/mcp_config.example.json",
     ".agents/plugins/marketplace.json",
     "config/dependencies.json",
     ".hypercraft/registry.json",
