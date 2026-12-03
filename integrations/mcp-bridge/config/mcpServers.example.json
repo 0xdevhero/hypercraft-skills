@@ -1,12 +1,12 @@
 {
   "mcpServers": {
     "hypercraft-bridge": {
-      "command": "E:/Hero/hypercraft-skills/integrations/mcp-bridge/.venv/Scripts/python.exe",
+      "command": "/path/to/hypercraft-skills/integrations/mcp-bridge/.venv/bin/python",
       "args": ["-m", "hypercraft_engineering_mcp.server"],
-      "cwd": "E:/Hero/hypercraft-skills/integrations/mcp-bridge",
+      "cwd": "/path/to/hypercraft-skills/integrations/mcp-bridge",
       "env": {
-        "HYPERCRAFT_ROOT": "E:/Hero/hypercraft-skills",
-        "ENGINEERING_WORKSPACE": "E:/Hero/hypercraft-skills"
+        "HYPERCRAFT_ROOT": "/path/to/hypercraft-skills",
+        "ENGINEERING_WORKSPACE": "/path/to/your-project"
       }
     }
   }

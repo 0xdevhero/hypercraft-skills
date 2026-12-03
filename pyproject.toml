@@ -1,19 +1,32 @@
 [build-system]
 requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
+
 [project]
 name = "hypercraft-engineering"
-version = "1.0.0"
+version = "1.0.1"
 description = "Platform-independent quality-first engineering skills framework"
 requires-python = ">=3.10"
 dependencies = ["PyYAML>=6.0.2"]
+
 [project.optional-dependencies]
-test = ["pytest>=8"]
+test = ["pytest>=8", "ruff>=0.8"]
+
 [project.scripts]
 hypercraft = "hypercraft_quality.cli:main"
+
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 python_files = ["test_*.py"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 120
+exclude = ["ecosystem", ".venv", "__pycache__", ".pytest_cache"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+ignore = ["E501"]

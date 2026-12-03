@@ -1,7 +1,8 @@
 {
   "name": "hypercraft-skills",
   "displayName": "HyperCraft Autonomous Engineering Suite",
-  "version": "1.0.0",
+  "version": "1.0.1",
+  "logo": "assets/logo.svg",
   "description": "Unified autonomous engineering suite for AI agents: architectural planning, editorial visuals, design intelligence, anti-slop UI, TDD, incremental builds, doubt-driven verification, clean-code simplification, and production API security.",
   "author": {
     "name": "HyperCraft Core Team"
