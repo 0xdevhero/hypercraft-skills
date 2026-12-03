@@ -17,7 +17,7 @@ The HyperCraft team takes the security of autonomous workflows and AI systems se
 If you discover a security vulnerability, weakness in an enforcement gate, or potential prompt injection attack within our skill definitions:
 
 1. **Do not disclose the vulnerability publicly.**
-2. Send an email to **security@hypercraft.dev** (or open a private security advisory on GitHub).
+2. Open a **Private Security Advisory** directly on GitHub: https://github.com/0xdevhero/hypercraft-skills/security/advisories/new
 3. Include:
    - Skill name and specific section.
    - Attack scenario or reproduction proof-of-concept.
