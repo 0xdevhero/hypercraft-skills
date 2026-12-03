@@ -8,7 +8,7 @@
 [![Skills: 519 Enterprise](https://img.shields.io/badge/Skills-519_Enterprise_Packs-brightgreen.svg)](#-ecosystem-domains-ecosystem)
 [![Token Savings: 98%](https://img.shields.io/badge/Token_Savings-98%25_Less_Context-blue.svg)](#-why-hypercraft-the-token-crisis-solved)
 [![Trading: Quant & SMC](https://img.shields.io/badge/Trading-Quant_%26_SMC_Suite-gold.svg)](#-trading--quant-suite-ecosystemtrading)
-[![Agents: 75 Specialists](https://img.shields.io/badge/Agents-75_Specialist_Personas-orange.svg)](#-specialized-agent-roster-agents)
+[![Agents: 83 Specialists](https://img.shields.io/badge/Agents-83_Specialist_Personas-orange.svg)](#-specialized-agent-roster-agents)
 [![Sponsor: 0xdevhero](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ff69b4.svg)](https://github.com/sponsors/0xdevhero)
 [![Patreon](https://img.shields.io/badge/Patreon-MdHussainurRahmanHero-FF424D.svg?logo=patreon&logoColor=white)](https://www.patreon.com/c/MdHussainurRahmanHero)
 [![Platforms](https://img.shields.io/badge/Platforms-Antigravity%20%7C%20Claude%20Code%20%7C%20Cursor%20%7C%20Codex-blueviolet.svg)](#-installation--quickstart)
@@ -45,7 +45,7 @@ flowchart TD
         direction TB
         Gov["📜 Mandatory Contract: AGENTS.md & docs/governance/"]
         CoreLoop["🔄 10 Core Packs: Plan ➔ Diagram ➔ UI Intelligence ➔ UI Craft ➔ TDD ➔ Build ➔ Verify ➔ Simplify ➔ Security ➔ Ship"]
-        Agents["🤖 75 Specialist Personas (agents/)"]
+        Agents["🤖 83 Specialist Personas (agents/)"]
         Gov --- CoreLoop --- Agents
     end
 
@@ -172,17 +172,22 @@ python scripts/validate_hypercraft.py
 
 ## 🤖 Specialized Agent Roster (`agents/`)
 
-HyperCraft ships with **75 autonomous, specialized agent personas** across architecture, multi-language code review, build resolution, and application security:
+HyperCraft ships with **83 autonomous, specialized agent personas** across architecture, multi-language code review, build resolution, quant trading, DevOps, AI engineering, and application security:
 
-### 👑 Core Master Personas
-| Persona | Role | Focus |
+### 👑 Core Master Subagents (8 Native Subagents)
+| Subagent | Role | Focus |
 |---|---|---|
 | **`hyper-architect`** | Principal Systems Architect | System decomposition, capability maps, contracts, and RFC plans. |
 | **`hyper-designer`** | Staff Product Designer | Modern editorial aesthetics, color harmony, typography pairings, and zero-slop UI. |
 | **`hyper-security-auditor`** | Lead AppSec Engineer | OWASP Top 10, financial prompt injection, threat modeling, and cryptographic integrity. |
 | **`hyper-reviewer`** | Principal Code Reviewer | Cyclomatic reduction, memory leak detection, immutability, and zero regression. |
+| **`hyper-trading-quant`** | Quantitative Trading Engineer | SMC/technical indicators, backtesting, Kelly risk management, and DeFi/bot security. |
+| **`hyper-bug-debugger`** | Principal Debugging Engineer | Root-cause crash hunting, flaky test isolation, build error resolution, and E2E verification. |
+| **`hyper-devops-cloud`** | Staff DevOps & Cloud Engineer | Docker, Kubernetes, CI/CD pipelines, Cloudflare/GCP, and release hardening. |
+| **`hyper-ai-agent-builder`** | Principal AI Agent Engineer | Multi-agent workflows, FastMCP servers, RAG pipelines, and LLM evals. |
 
-### 🛠️ Specialized Full-Stack Roster (71 Agents)
+### 🛠️ Specialized Full-Stack Roster (75 Personas)
+- **Domain Lead Personas (4)**: `hyper-database-engineer`, `hyper-mobile-developer`, `hyper-video-3d-creator`, `hyper-science-researcher`.
 - **Language Reviewers (11)**: `typescript-reviewer`, `python-reviewer`, `go-reviewer`, `rust-reviewer`, `swift-reviewer`, `kotlin-reviewer`, `cpp-reviewer`, `csharp-reviewer`, `php-reviewer`, `ruby-reviewer`, `bengali-reviewer`.
 - **Framework & Database Reviewers (8)**: `react-reviewer`, `vue-reviewer`, `django-reviewer`, `fastapi-reviewer`, `flutter-reviewer`, `database-reviewer`, `mle-reviewer`, `healthcare-reviewer`.
 - **Compiler & Build Error Resolvers (11)**: `build-error-resolver`, `react-build-resolver`, `go-build-resolver`, `rust-build-resolver`, `swift-build-resolver`, `kotlin-build-resolver`, `dart-build-resolver`, `cpp-build-resolver`, `django-build-resolver`, `java-build-resolver`, `pytorch-build-resolver`.

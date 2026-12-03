@@ -1,6 +1,6 @@
 ---
 name: hypercraft-protocol
-description: Always-on HyperCraft Autonomous Engineering & Quant Trading activation protocol for 75 specialist personas, universal SDLC quality loop, and on-demand ecosystem retrieval.
+description: Always-on HyperCraft Autonomous Engineering & Quant Trading activation protocol for 83 specialist personas, universal SDLC quality loop, and on-demand ecosystem retrieval.
 trigger: always_on
 ---
 
@@ -11,7 +11,7 @@ All agents, coordinators, and assistants must adhere to the following execution 
 
 ---
 
-## 1. Persona & Specialist Activation (75 Specialist Agents)
+## 1. Persona & Specialist Activation (83 Specialist Agents)
 Adopt the corresponding specialist agent in `agents/*.md` based on the operational phase:
 - **System Architecture & Blueprints:** Adopt `agents/architect.md` or `agents/code-architect.md` before writing implementation code.
 - **Code Review & Quality Gate:** Proactively review modified code against `agents/code-reviewer.md` (or language specialists: `python-reviewer`, `go-reviewer`, `rust-reviewer`, `flutter-reviewer`, `django-reviewer`).
