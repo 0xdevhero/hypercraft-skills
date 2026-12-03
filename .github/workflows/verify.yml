@@ -9,6 +9,9 @@ on:
 permissions:
   contents: read
 
+env:
+  PYTHONUTF8: "1"
+
 jobs:
   validate:
     name: Validate & Test (${{ matrix.os }}, py${{ matrix.python-version }})
